@@ -3,16 +3,29 @@
     "configurations": [
         {
             "name": "Debug on NUCLEO-C031C6",
-            "type": "cortex-debug",
+            "type": "gdbtarget",
             "request": "launch",
-            "servertype": "pyocd",
-            "serverpath": "pyocd",
-            "targetId": "stm32c031c6tx",
             "cwd": "${workspaceFolder}",
-            "executable": "${command:cmake.launchTargetPath}",
+            "program": "${command:cmake.launchTargetPath}",
+            "gdb": "arm-none-eabi-gdb",
             "preLaunchTask": "Build",
-            "runToEntryPoint": "main",
-            "showDevDebugOutput": "none"
+            "verbose": true,
+            "logFile": "${workspaceFolder}/build/debug-adapter.log",
+            "initCommands": [
+                "load",
+                "break main"
+            ],
+            "target": {
+                "server": "pyocd",
+                "serverParameters": [
+                    "gdbserver",
+                    "--port", "50000",
+                    "--target", "stm32c031c6tx"
+                ],
+                "port": "50000",
+                "serverPortRegExp": "Listening on port ([0-9]+)"
+            },
+            "definitionPath": "${workspaceFolder}/boards/nucleo-c031c6/STM32C031.svd"
         }
     ]
 }

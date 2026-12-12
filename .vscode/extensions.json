@@ -3,6 +3,6 @@
         "arm.environment-manager",
         "ms-vscode.cmake-tools",
         "ms-vscode.cpptools",
-        "marus25.cortex-debug"
+        "arm.vscode-cmsis-debugger"
     ]
 }
