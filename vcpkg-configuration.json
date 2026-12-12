@@ -1,0 +1,15 @@
+{
+  "registries": [
+    {
+      "kind": "artifact",
+      "name": "arm",
+      "location": "https://artifacts.tools.arm.com/vcpkg-registry"
+    }
+  ],
+  "requires": {
+    "arm:compilers/arm/arm-none-eabi-gcc": "14.2.1",
+    "arm:tools/kitware/cmake": "4.4.0",
+    "arm:tools/ninja-build/ninja": "1.13.2",
+    "arm:debuggers/pyocd/pyocd": "0.46.1"
+  }
+}

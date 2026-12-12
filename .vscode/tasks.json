@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "cmake",
+            "command": "build",
+            "preset": "${command:cmake.activeBuildPresetName}",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "Flash and run",
+            "detail": "Build, load the selected lesson into the board with pyOCD, and let it run.",
+            "type": "shell",
+            "command": "pyocd",
+            "args": ["load", "--target", "stm32c031c6tx", "${command:cmake.launchTargetPath}"],
+            "dependsOn": "Build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Install STM32C0 target support (once per computer)",
+            "detail": "Downloads the Keil STM32C0xx device pack that pyOCD needs for this MCU.",
+            "type": "shell",
+            "command": "pyocd",
+            "args": ["pack", "install", "stm32c031c6"],
+            "problemMatcher": []
+        }
+    ]
+}

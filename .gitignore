@@ -1,0 +1,8 @@
+# Local clone of QuantumLeaps/modern-embedded-programming-course (has its own git history)
+/modern-embedded-programming-course/
+
+# macOS Finder metadata
+.DS_Store
+
+# CMake build output
+/build/

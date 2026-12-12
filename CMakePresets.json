@@ -1,0 +1,23 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "nucleo-c031c6",
+      "displayName": "NUCLEO-C031C6 (GCC, Debug)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/nucleo-c031c6",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi-gcc.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "nucleo-c031c6",
+      "displayName": "NUCLEO-C031C6 (GCC, Debug)",
+      "configurePreset": "nucleo-c031c6"
+    }
+  ]
+}
