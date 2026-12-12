@@ -13,7 +13,8 @@ and the [User Guide](../User_Guide.md) for build, flash and debug.
 `24438678ec8c6240a9fd8de57afbcc8285d0306c` (tag 3.1.4). The course
 repository is licensed under GNU AGPL v3.
 
-- `src/main.c`: unchanged.
+- `src/main.c`: explanatory comments added (2026-12-13); every C
+  statement is unchanged from the course version.
 - `src/stm32c031.h`: changed (2026-12-13). Each register address is now
   written as a peripheral base address plus the register's offset
   (`GPIOA_BASE + 0x18U` for BSRR, `RCC_BASE + 0x34U` for IOPENR) instead of
