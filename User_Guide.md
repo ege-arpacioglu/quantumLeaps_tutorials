@@ -152,6 +152,20 @@ Add a format to any expression in **Watch** or **Live Watch**, with no space aft
 
 ---
 
+## 🎓 Lessons
+
+| Lesson | Topic | Folder | Course source |
+| --- | --- | --- | --- |
+| 5 | Preprocessor and `volatile` | [lesson5](lesson5/README.md) | `lesson-05/stm32c031-keil` |
+| 6 | Bitwise operators | [lesson6](lesson6/README.md) | `lesson-06/stm32c031-keil` |
+
+> [!tip] Choosing which lesson to build, flash or debug
+> All lessons build together. To pick the one that **Flash and run** and **Debug on NUCLEO-C031C6** use:
+> Command Palette (Cmd+Shift+P) → **CMake: Set Launch/Debug Target** → choose `lesson5` or `lesson6`.
+> The status bar at the bottom shows the current target.
+
+---
+
 ## ➕ Adding a new lesson
 
 > [!example] Three steps
@@ -173,7 +187,7 @@ Add a format to any expression in **Watch** or **Live Watch**, with no space aft
 
 > [!failure]- "Failed to launch PyOCD GDB Server: Timeout"
 > This came from the old Cortex-Debug configuration. Cortex-Debug 1.12.1 waits for pyOCD to print "GDB server *started* on port", but current pyOCD prints "GDB server *listening* on port", so it always timed out.
-> The debug configuration now uses the **Arm CMSIS Debugger**, which is set to match pyOCD's real message. Choose **Debug on NUCLEO-C031C6** in Run and Debug.
+> The debug configuration now uses the **Arm CMSIS Debugger**, which starts pyOCD on the fixed port 50000 and connects to it. Choose **Debug on NUCLEO-C031C6** in Run and Debug.
 
 > [!failure]- "Port 50000 not available" / debugger cannot connect
 > A pyOCD server from an earlier session is still running. Stop it in a terminal:

@@ -9,4 +9,5 @@ set(CMAKE_C_EXTENSIONS ON)   # gnu11: the startup code uses GNU extensions
 include(cmake/nucleo-c031c6.cmake)
 
 # One folder per course lesson.
+add_subdirectory(lesson5)
 add_subdirectory(lesson6)
