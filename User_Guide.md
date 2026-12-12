@@ -36,6 +36,7 @@ updated: 2026-12-12
 - [STM32C031C6 datasheet](docs/stm32c031c6.pdf): pins, memory sizes, electrical data
 - [STM32C0x1 reference manual](docs/stm32c0x1_ref-man.pdf): every peripheral register (RCC, GPIO, …)
 - [NUCLEO-C031C6 board document](docs/stm32-nucleo-c031c6-board.pdf)
+- [Claude Working Notes](docs/Claude_Working_Notes.md): the agreements and project state Claude reads at the start of each session (via `CLAUDE.md`), so work continues on any computer
 
 ---
 

@@ -12,7 +12,7 @@ setup works on macOS, Windows and Linux: the tools are listed in
 | `lessonN/` | One folder per lesson: `src/`, `CMakeLists.txt`, `README.md` |
 | `boards/nucleo-c031c6/` | Startup code and linker script shared by all lessons; `STM32C031.svd` (peripheral register descriptions for the debugger, from Keil.STM32C0xx_DFP 2.4.0, Apache-2.0, © STMicroelectronics) |
 | `cmake/` | Toolchain file and the `add_nucleo_c031c6_executable()` helper |
-| `docs/` | STM32C031C6 datasheet, STM32C0x1 reference manual, board document |
+| `docs/` | STM32C031C6 datasheet, STM32C0x1 reference manual, board document; `Claude_Working_Notes.md` (agreements and project state for Claude sessions) |
 | `modern-embedded-programming-course/` | Local clone of the course repository (not tracked here, see `.gitignore`) |
 | `build/` | Build output (not tracked) |
 
