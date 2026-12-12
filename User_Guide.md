@@ -159,6 +159,10 @@ Add a format to any expression in **Watch** or **Live Watch**, with no space aft
 | 5 | Preprocessor and `volatile` | [lesson5](lesson5/README.md) | `lesson-05/stm32c031-keil` |
 | 6 | Bitwise operators | [lesson6](lesson6/README.md) | `lesson-06/stm32c031-keil` |
 
+> [!info] Two files per lesson
+> - `lessonN/src/main.c`: **your working file**. Edit, build, flash and debug this one.
+> - `lessonN/src/explanations.c`: the same code with long explanations. **Read-only reference**; it is not compiled, so changes there have no effect.
+
 > [!tip] Choosing which lesson to build, flash or debug
 > All lessons build together. To pick the one that **Flash and run** and **Debug on NUCLEO-C031C6** use:
 > Command Palette (Cmd+Shift+P) → **CMake: Set Launch/Debug Target** → choose `lesson5` or `lesson6`.

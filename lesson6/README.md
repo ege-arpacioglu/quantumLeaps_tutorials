@@ -15,6 +15,11 @@ repository is licensed under GNU AGPL v3.
 
 Startup code and linker script come from `../boards/nucleo-c031c6/`.
 
+- `src/main.c`: the file you edit and run.
+- `src/explanations.c`: the same code with long explanations (bitwise
+  examples with their expected results, how each mask is built from the
+  pin number), for reading only. It is not compiled.
+
 ## What to expect on the board
 
 - LD4 (green, PA5) blinks.
